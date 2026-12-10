@@ -46,6 +46,8 @@ The full FreeSurfer-style pipeline (sphere, cortical ribbon, curvature, thicknes
 
 Use Brainana to process your own macaque anatomical and functional MRI data into the same surface space and format.
 
+`?h.sphere`: NMT2Sym/NMT2Asym use the regular icosahedral sphere of their (CIVET) mesh, Yerkes19 the standard fs_LR 32k sphere, and MEBRAINS/D99 FreeSurfer `mris_sphere` (D99 folds relaxed locally).
+
 ## Volumetric atlas projection on surface
 
 Volume atlases were sampled at 11 depths between the white and pial surfaces and limited to the cortex label. Label atlases keep the most common label across depths, and unlabelled cortex vertices take their neighbours' label. Continuous maps keep the value nearest mid-thickness and are not filled.
